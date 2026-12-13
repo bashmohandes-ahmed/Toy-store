@@ -1,0 +1,2 @@
+export type Product = { id:string; name:string; slug:string; description:string; price_cents:number; compare_at_cents:number|null; image_url:string; category:string; stock:number; featured:boolean; active:boolean };
+export const money=(cents:number)=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"}).format(cents/100);
